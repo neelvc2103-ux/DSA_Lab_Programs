@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "*.c": "c",
+        "iostream": "cpp",
+        "ostream": "cpp"
+    },
+    "python-envs.pythonProjects": [
+        {
+            "path": "CODEDEX_project",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
+}
